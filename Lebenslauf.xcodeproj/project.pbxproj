@@ -56,9 +56,9 @@
 			children = (
 				CA4B8E6A2D5226380051345D /* Views */,
 				CA4B8E692D52262C0051345D /* Model */,
-				CE75F1EE2C8B1427001AD0A3 /* LebenslaufApp.swift */,
 				CE75F1F22C8B1428001AD0A3 /* Assets.xcassets */,
 				CE75F1F42C8B1428001AD0A3 /* Preview Content */,
+				CE75F1EE2C8B1427001AD0A3 /* LebenslaufApp.swift */,
 			);
 			path = Lebenslauf;
 			sourceTree = "<group>";
