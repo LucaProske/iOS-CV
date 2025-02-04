@@ -6,4 +6,15 @@
 //
 
 import Foundation
+import SwiftUI
+
+struct PersonInfo {
+    let name: String
+    let geb: String
+    let wohnort: String
+    
+}
+
+
+    
 

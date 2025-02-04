@@ -1,7 +1,7 @@
 {
   "images" : [
     {
-      "filename" : "Bildschirmfoto 2025-02-03 um 15.28.40 1.png",
+      "filename" : "IMG_6983.jpeg",
       "idiom" : "universal",
       "scale" : "1x"
     },
@@ -11,18 +11,6 @@
     },
     {
       "idiom" : "universal",
-      "scale" : "3x"
-    },
-    {
-      "idiom" : "iphone",
-      "scale" : "1x"
-    },
-    {
-      "idiom" : "iphone",
-      "scale" : "2x"
-    },
-    {
-      "idiom" : "iphone",
       "scale" : "3x"
     }
   ],

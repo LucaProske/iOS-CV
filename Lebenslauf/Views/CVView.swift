@@ -9,9 +9,8 @@ import SwiftUI
 
 struct CVView: View {
     var body: some View {
-        VStack{
-          
-        }
+        HeaderView()
+        //HeaderSubView()
     }
 }
 
