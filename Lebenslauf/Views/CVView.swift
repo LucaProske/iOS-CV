@@ -16,8 +16,13 @@ struct CVView: View {
             VStack {
                 
                 HeaderView()
-                Spacer()
-                    .frame(height: 20)
+                    .background{
+                        RoundedRectangle(cornerRadius: 15.0)
+                            .foregroundStyle(.mint)
+                            .shadow(radius: 15.0)
+                            .ignoresSafeArea()
+                        
+                    }
 
                 ScrollView {
                     VStack{
