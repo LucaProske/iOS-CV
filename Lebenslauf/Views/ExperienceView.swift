@@ -14,9 +14,14 @@ struct ExperienceView: View {
        ]
     
     var body: some View {
+        VStack{
+            Text("Berufserfahrung")
+                .font(.title2)
+                .underline()
+        }
         HStack {
-            
                 VStack {
+                    
                     ExperienceSubview(experience: experiences[0])
                 }
                 Divider()
@@ -24,6 +29,7 @@ struct ExperienceView: View {
                 VStack{
                     ExperienceSubview(experience: experiences[1])
                 }
+            
             
             
         }
