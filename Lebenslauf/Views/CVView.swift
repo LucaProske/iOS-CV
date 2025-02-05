@@ -18,6 +18,7 @@ struct CVView: View {
                 HeaderView()
                 Spacer()
                     .frame(height: 20)
+
                 ScrollView {
                     VStack{
                         

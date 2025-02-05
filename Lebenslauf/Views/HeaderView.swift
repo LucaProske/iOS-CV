@@ -45,12 +45,23 @@ struct HeaderView: View {
                     
                 }
                 
-            }
-            .background{
-                RoundedRectangle(cornerRadius: 15.0)
-                    .foregroundStyle(.cyan)
-                    .shadow(radius: 15.0)
                 
+            }
+//            .background{
+//                RoundedRectangle(cornerRadius: 15.0)
+//                    .foregroundStyle(.cyan)
+//                    .shadow(radius: 15.0)
+//                
+//            }
+            VStack {
+                Button {
+                    print("Lucaproske@gmx.de")
+                } label: {
+                    Image(systemName:"envelope.fill")
+                        .resizable()
+                        .frame(width: 80, height: 50)
+                }
+
             }
         }
     }
