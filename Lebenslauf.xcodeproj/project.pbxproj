@@ -22,6 +22,7 @@
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CA4B8E692D52262C0051345D /* Model */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Model; sourceTree = "<group>"; };
 		CA4B8E6A2D5226380051345D /* Views */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Views; sourceTree = "<group>"; };
+		CABC5A122D538F1800F692E9 /* SubViews */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SubViews; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,6 +55,7 @@
 		CE75F1ED2C8B1427001AD0A3 /* Lebenslauf */ = {
 			isa = PBXGroup;
 			children = (
+				CABC5A122D538F1800F692E9 /* SubViews */,
 				CA4B8E6A2D5226380051345D /* Views */,
 				CA4B8E692D52262C0051345D /* Model */,
 				CE75F1F22C8B1428001AD0A3 /* Assets.xcassets */,
@@ -89,6 +91,7 @@
 			fileSystemSynchronizedGroups = (
 				CA4B8E692D52262C0051345D /* Model */,
 				CA4B8E6A2D5226380051345D /* Views */,
+				CABC5A122D538F1800F692E9 /* SubViews */,
 			);
 			name = Lebenslauf;
 			productName = Lebenslauf;
