@@ -8,17 +8,28 @@
 import SwiftUI
 
 struct CVView: View {
-    
+
       
     
     var body: some View {
-        
-            
-        HeaderView(person: PersonInfo(name: "Luca Proske", geb: "15.01.2001", wohnort: "De ,Hannover"))
-        
-        ExperienceContentView()
-    
-            
+        ScrollView{
+            VStack {
+                
+                HeaderView()
+                Spacer()
+                    .frame(height: 40)
+                Text("Berufserfahrung")
+                    .font(.title2)
+                ExperienceView()
+                Spacer()
+                    .frame(height: 40)
+                Text("Ausbildung")
+                    .font(.title2)
+                    EducationView()
+                Spacer()
+                    
+                
+            }}
     }
     
     
