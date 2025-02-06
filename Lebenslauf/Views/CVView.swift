@@ -33,18 +33,22 @@ struct CVView: View {
                         .foregroundStyle(.white)
                         .shadow(radius: 30.0)
                 }
-            }
-            Divider()
-            VStack {
                 
-                EducationView()
-                Spacer()
+                Divider()
+                VStack {
+                    
+                    EducationView()
+                    Spacer()
+                }
+                .background{
+                    RoundedRectangle(cornerRadius:15.0)
+                        .foregroundStyle(.white)
+                        .shadow(radius: 30.0)
+                }
             }
-            
         }
     }
 }
-
 
 
 

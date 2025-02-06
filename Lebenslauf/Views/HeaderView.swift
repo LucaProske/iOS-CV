@@ -20,8 +20,6 @@ struct HeaderView: View {
                         .scaledToFit()
                         .clipShape(Circle())
                         .frame(width: 200, height: 200)
-                        .background(.black)
-                        .clipShape(Circle())
                 }
                 HStack {
                     VStack{
@@ -33,6 +31,12 @@ struct HeaderView: View {
                         Text("Name: \(person.name)")
                         Text("Geb: \(person.geb)")
                         Text("Wohnort: \(person.wohnort)")
+                    }
+                    .background{
+                        UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
+                            .foregroundStyle(.white)
+                            .shadow(radius: 15)
+                            .frame(width: 180, height: 130)
                     }
                     Spacer()
                 }
