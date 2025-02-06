@@ -9,9 +9,9 @@ import Foundation
 
 struct Experience {
     let titel: String
-    let firma: String
-    let ort: String
-    let von: Int
-    let bis: Int
+    let company: String
+    let location: String
+    let beginn: Int
+    let end: Int
     
 }

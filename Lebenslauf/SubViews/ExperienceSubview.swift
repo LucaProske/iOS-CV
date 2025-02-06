@@ -15,10 +15,10 @@ struct ExperienceSubview: View {
 //                .font(.headline)
 //                .underline()
             Text("Titel: \(experience.titel)")
-            Text("Firma: \(experience.firma)")
-            Text("Ort: \(experience.ort)")
-            Text("Von: \(experience.von)")
-            Text("Bis: \(experience.bis)")
+            Text("Firma: \(experience.company)")
+            Text("Ort: \(experience.location)")
+            Text("Von: \(experience.beginn)")
+            Text("Bis: \(experience.end)")
         }
     }
 }

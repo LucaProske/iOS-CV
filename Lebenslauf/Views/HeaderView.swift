@@ -14,21 +14,15 @@ struct HeaderView: View {
     var body: some View {
         VStack{
             HStack{
-                
                 Spacer()
-                HStack(alignment: .center, spacing: 0) {Image("IMG_6983")
+                HStack(alignment: .center, spacing: 0) {Image(.profilbild)
                         .resizable()
-                        .scaledToFill()
-                        .background()
-                        .padding(0)
-                        .frame(width: 180, height: 150, alignment: .leading)
-                        .background(.white)
-                        .cornerRadius(100)
-                    //                Spacer()
-                    
-                    
+                        .scaledToFit()
+                        .clipShape(Circle())
+                        .frame(width: 200, height: 200)
+                        .background(.black)
+                        .clipShape(Circle())
                 }
-                
                 HStack {
                     VStack{
                         Text("Persönliche Daten")
@@ -39,20 +33,10 @@ struct HeaderView: View {
                         Text("Name: \(person.name)")
                         Text("Geb: \(person.geb)")
                         Text("Wohnort: \(person.wohnort)")
-                        
                     }
                     Spacer()
-                    
                 }
-                
-                
             }
-//            .background{
-//                RoundedRectangle(cornerRadius: 15.0)
-//                    .foregroundStyle(.cyan)
-//                    .shadow(radius: 15.0)
-//                
-//            }
             VStack {
                 Button {
                     print("Lucaproske@gmx.de")
@@ -61,8 +45,9 @@ struct HeaderView: View {
                         .resizable()
                         .frame(width: 80, height: 50)
                 }
-
             }
+            Spacer()
+                .frame(height: 10)
         }
     }
 }
