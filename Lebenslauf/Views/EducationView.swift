@@ -14,6 +14,7 @@ struct EducationView: View {
             
             VStack{
                 Text("Ausbildung")
+                    .bold()
                     .font(.headline)
                     .underline()
                 Spacer()
@@ -23,11 +24,15 @@ struct EducationView: View {
                 Text("Von: \(education.von)")
                 Text("Bis: \(education.bis)")
             }
-            Spacer()
         }
-        .padding()
+//        .background{
+//            UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
+//                .foregroundStyle(.cyan)
+//                .shadow(radius: 15)
+//                .ignoresSafeArea()
+//                .frame(width: 380, height: 130)
+//        }
     }
-        
 }
 
 #Preview {

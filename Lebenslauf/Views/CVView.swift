@@ -16,35 +16,46 @@ struct CVView: View {
         VStack {
             HeaderView()
                 .background{
-                    RoundedRectangle(cornerRadius: 15.0)
-                        .foregroundStyle(.mint)
-                        .shadow(radius: 15.0)
+                    UnevenRoundedRectangle(bottomLeadingRadius: 15,bottomTrailingRadius: 15)
+                    Image(.hintergrundbild)
+                        .resizable()
                         .ignoresSafeArea()
+                        .scaledToFill()
                 }
-            Spacer()
             ScrollView {
+                Spacer()
+                    .frame(height: 20)
                 VStack{
                     ExperienceView()
-                    Spacer()
-                        .frame(height: 40)
                 }
-                .background{
-                    RoundedRectangle(cornerRadius:15.0)
-                        .foregroundStyle(.white)
-                        .shadow(radius: 30.0)
-                }
-                
                 Divider()
                 VStack {
-                    
                     EducationView()
-                    Spacer()
                 }
-                .background{
-                    RoundedRectangle(cornerRadius:15.0)
+                Spacer()
+                    .frame(height: 50)
+                Divider()
+            }
+            .background{
+                UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
+                    .foregroundStyle(.mint)
+                    .shadow(radius: 15)
+                    .frame(width: 380, height: 470)
+                    .opacity(0.55)
+                
+                
+            }
+            HStack {
+                Button(action: {
+                    print("Email: Lucaproske@gmx.de")
+                }, label: {
+                    Text("contact me")
+                        .fontWeight(.medium)
                         .foregroundStyle(.white)
-                        .shadow(radius: 30.0)
-                }
+                        .padding()
+                        .background(.black)
+                        .clipShape(.capsule)
+                })
             }
         }
     }
@@ -52,6 +63,16 @@ struct CVView: View {
 
 
 
+
 #Preview {
     CVView()
 }
+//.background{
+//    UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
+//        .foregroundStyle(.mint)
+//        .shadow(radius: 15)
+//        .frame(width: 580, height: 630)
+//        .opacity(0.55)
+//    
+//    
+//}

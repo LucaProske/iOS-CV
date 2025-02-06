@@ -37,17 +37,9 @@ struct HeaderView: View {
                             .foregroundStyle(.white)
                             .shadow(radius: 15)
                             .frame(width: 180, height: 130)
+                            .opacity(0.55)
                     }
                     Spacer()
-                }
-            }
-            VStack {
-                Button {
-                    print("Lucaproske@gmx.de")
-                } label: {
-                    Image(systemName:"envelope.fill")
-                        .resizable()
-                        .frame(width: 80, height: 50)
                 }
             }
             Spacer()
@@ -57,5 +49,5 @@ struct HeaderView: View {
 }
 
 #Preview {
-    HeaderView()
+    CVView()
 }

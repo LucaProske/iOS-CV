@@ -18,20 +18,34 @@ struct ExperienceView: View {
             Text("Berufserfahrung")
                 .font(.title2)
                 .underline()
-        }
-        HStack {
+            Spacer()
+                .frame(height: 20)
             VStack {
-                ExperienceSubview(experience: experiences[0])
-            }
-            Divider()
-                .frame(height: 110)
-            VStack{
-                ExperienceSubview(experience: experiences[1])
+                VStack {
+                    ExperienceSubview(experience: experiences[0])
+                }
+//                .background{
+//                    UnevenRoundedRectangle(bottomTrailingRadius: 15)
+//                        .foregroundStyle(.white)
+//                        .shadow(radius: 15)
+//                        .frame(width: 180, height: 120)
+//                }
+                Divider()
+                VStack{
+                    ExperienceSubview(experience: experiences[1])
+                }
             }
         }
+//        .background{
+//            UnevenRoundedRectangle(bottomTrailingRadius: 15)
+//                .foregroundStyle(.cyan)
+//                .shadow(radius: 15)
+//                .frame(width: 380, height: 420)
+//        }
         
     }
 }
+
 
 #Preview {
     ExperienceView()
