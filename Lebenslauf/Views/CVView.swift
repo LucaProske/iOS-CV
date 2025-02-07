@@ -8,9 +8,7 @@
 import SwiftUI
 
 struct CVView: View {
-    
     @Environment(\.openURL) private var openURL
-    
     var body: some View {
         VStack {
             HeaderView()
@@ -22,22 +20,7 @@ struct CVView: View {
                         .frame(width: 400, height: 200 )
                         .cornerRadius(15)
                 }
-            ScrollView {
-                Spacer()
-                    .frame(height: 20)
-                VStack{
-                    ExperienceView()
-                }
-                Spacer()
-                    .frame(height: 70)
-                VStack {
-                    EducationView()
-                }
-                Spacer()
-                    .frame(height: 50)
-                Divider()
-            }
-            VStack{
+            HStack{
                 Button(
                     action: {
                         openURL(URL(string: "https://www.linkedin.com/in/luca-proske-193403325/")!)
@@ -46,8 +29,40 @@ struct CVView: View {
                         Image(.linkedIN)
                             .resizable()
                             .scaledToFit()
-                            .frame(width: 30, height: 30)
+                            .frame(width: 50, height: 50)
                     })
+                Button{
+                    print("Gmail")
+                }
+                label: {
+                    Image(.gmail)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 50, height: 50)
+                }
+                Button{
+                    print("Instagram")
+                }label: {
+                    Image(.instagram)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 50, height: 50)
+                }
+            }
+            ScrollView {
+                Spacer()
+                    .frame(height: 20)
+                VStack{
+                    ExperienceView()
+                }
+                Spacer()
+                    .frame(height: 50)
+                VStack {
+                    EducationView()
+                }
+                Spacer()
+                    .frame(height: 50)
+                Divider()
             }
         }
         .background{
@@ -56,9 +71,10 @@ struct CVView: View {
                 .scaledToFill()
                 .ignoresSafeArea()
         }
+        
     }
+    
 }
-
 
 
 
