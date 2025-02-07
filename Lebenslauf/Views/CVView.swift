@@ -9,18 +9,18 @@ import SwiftUI
 
 struct CVView: View {
     
-    
+    @Environment(\.openURL) private var openURL
     
     var body: some View {
-        
         VStack {
             HeaderView()
                 .background{
-                    UnevenRoundedRectangle(bottomLeadingRadius: 15,bottomTrailingRadius: 15)
                     Image(.hintergrundbild)
                         .resizable()
-                        .ignoresSafeArea()
                         .scaledToFill()
+                        .ignoresSafeArea()
+                        .frame(width: 400, height: 200 )
+                        .cornerRadius(15)
                 }
             ScrollView {
                 Spacer()
@@ -28,7 +28,8 @@ struct CVView: View {
                 VStack{
                     ExperienceView()
                 }
-                Divider()
+                Spacer()
+                    .frame(height: 70)
                 VStack {
                     EducationView()
                 }
@@ -36,27 +37,24 @@ struct CVView: View {
                     .frame(height: 50)
                 Divider()
             }
-            .background{
-                UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
-                    .foregroundStyle(.mint)
-                    .shadow(radius: 15)
-                    .frame(width: 380, height: 470)
-                    .opacity(0.55)
-                
-                
+            VStack{
+                Button(
+                    action: {
+                        openURL(URL(string: "https://www.linkedin.com/in/luca-proske-193403325/")!)
+                    },
+                    label: {
+                        Image(.linkedIN)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 30, height: 30)
+                    })
             }
-            HStack {
-                Button(action: {
-                    print("Email: Lucaproske@gmx.de")
-                }, label: {
-                    Text("contact me")
-                        .fontWeight(.medium)
-                        .foregroundStyle(.white)
-                        .padding()
-                        .background(.black)
-                        .clipShape(.capsule)
-                })
-            }
+        }
+        .background{
+            Image(.hintergrund)
+                .resizable()
+                .scaledToFill()
+                .ignoresSafeArea()
         }
     }
 }
@@ -67,12 +65,4 @@ struct CVView: View {
 #Preview {
     CVView()
 }
-//.background{
-//    UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
-//        .foregroundStyle(.mint)
-//        .shadow(radius: 15)
-//        .frame(width: 580, height: 630)
-//        .opacity(0.55)
-//    
-//    
-//}
+

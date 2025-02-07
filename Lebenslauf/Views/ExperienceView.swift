@@ -16,37 +16,29 @@ struct ExperienceView: View {
     var body: some View {
         VStack{
             Text("Berufserfahrung")
+                .background {
+                    RoundedRectangle(cornerRadius: 15)
+                        .foregroundStyle(.white)
+                        .frame(width: 200, height: 25)
+                        .opacity(0.7)
+                }
                 .font(.title2)
-                .underline()
             Spacer()
                 .frame(height: 20)
             VStack {
                 VStack {
                     ExperienceSubview(experience: experiences[0])
                 }
-//                .background{
-//                    UnevenRoundedRectangle(bottomTrailingRadius: 15)
-//                        .foregroundStyle(.white)
-//                        .shadow(radius: 15)
-//                        .frame(width: 180, height: 120)
-//                }
                 Divider()
                 VStack{
                     ExperienceSubview(experience: experiences[1])
                 }
             }
         }
-//        .background{
-//            UnevenRoundedRectangle(bottomTrailingRadius: 15)
-//                .foregroundStyle(.cyan)
-//                .shadow(radius: 15)
-//                .frame(width: 380, height: 420)
-//        }
-        
     }
 }
 
 
 #Preview {
-    ExperienceView()
+    CVView()
 }

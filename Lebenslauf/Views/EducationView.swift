@@ -14,27 +14,59 @@ struct EducationView: View {
             
             VStack{
                 Text("Ausbildung")
-                    .bold()
-                    .font(.headline)
-                    .underline()
+                    .background {
+                        RoundedRectangle(cornerRadius: 15)
+                            .foregroundStyle(.white)
+                            .frame(width: 200, height: 25)
+                            .opacity(0.7)
+                    }
+                    .font(.title2)
+                Spacer()
+                    .frame(height: 20)
                 Spacer()
                     .frame(height: 10)
                 Text("Name: \(education.name)")
+                    .background {
+                        RoundedRectangle(cornerRadius: 15)
+                            .foregroundStyle(.white)
+                            .frame(width: 200, height: 25)
+                            .opacity(0.7)
+                    }
+                Spacer()
+                    .frame(height: 7)
                 Text("Schule: \(education.school)")
+                    .background {
+                        RoundedRectangle(cornerRadius: 15)
+                            .foregroundStyle(.white)
+                            .frame(width: 200, height: 25)
+                            .opacity(0.7)
+                    }
+                Spacer()
+                    .frame(height: 7)
                 Text("Von: \(education.von)")
+                    .background {
+                        RoundedRectangle(cornerRadius: 15)
+                            .foregroundStyle(.white)
+                            .frame(width: 200, height: 25)
+                            .opacity(0.7)
+                    }
+                Spacer()
+                    .frame(height: 7)
                 Text("Bis: \(education.bis)")
+                    .background {
+                        RoundedRectangle(cornerRadius: 15)
+                            .foregroundStyle(.white)
+                            .frame(width: 200, height: 25)
+                            .opacity(0.7)
+                    }
+                Spacer()
+                    .frame(height: 7)
             }
         }
-//        .background{
-//            UnevenRoundedRectangle(topLeadingRadius: 15, bottomTrailingRadius: 15)
-//                .foregroundStyle(.cyan)
-//                .shadow(radius: 15)
-//                .ignoresSafeArea()
-//                .frame(width: 380, height: 130)
-//        }
     }
 }
 
+
 #Preview {
-    EducationView()
+    CVView()
 }
